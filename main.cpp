@@ -33,18 +33,33 @@ void divisor_count() {
     (void)count;
 }
 
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
 extern "C" int prime_hollow();
-extern "C" void lucid_crescent();
-extern "C" void brisk_ripple();
-extern "C" void sable_kite();
+extern "C" void misty_crescent();
+extern "C" void swift_lantern();
 
 int main() {
     integer_power();
     is_prime();
     sum_pair();
     divisor_count();
-    lucid_crescent();
-    brisk_ripple();
-    sable_kite();
+    is_palindrome();
+    small_factorial();
+    misty_crescent();
+    swift_lantern();
     return prime_hollow();
 }
