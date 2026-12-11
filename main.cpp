@@ -8,6 +8,15 @@ void integer_power() {
     (void)power;
 }
 
+void is_prime() {
+    int n = 97;
+    bool prime = (n > 1);
+    for (int d = 2; d * d <= n; ++d) {
+        if (n % d == 0) { prime = false; break; }
+    }
+    (void)prime;
+}
+
 void sum_pair() {
     int left = 3;
     int right = 9;
@@ -24,67 +33,16 @@ void divisor_count() {
     (void)count;
 }
 
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
-}
-
-void is_prime() {
-    int n = 97;
-    bool prime = (n > 1);
-    for (int d = 2; d * d <= n; ++d) {
-        if (n % d == 0) { prime = false; break; }
-    }
-    (void)prime;
-}
-
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
-void fibonacci_sum() {
-    int f0 = 0, f1 = 1;
-    int acc = 0;
-    for (int i = 0; i < 10; ++i) {
-        acc += f0;
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)acc;
-}
-
-void merge_text() {
-    std::string a = "quiet";
-    std::string b = "stone";
-    std::string joined = a + "_" + b;
-    (void)joined;
-}
-
 extern "C" int prime_hollow();
-extern "C" void verdant_quartz();
-extern "C" void quiet_grove();
-extern "C" void sable_fjord();
-extern "C" void subtle_fjord();
+extern "C" void frost_canyon();
+extern "C" void clever_harbor();
 
 int main() {
     integer_power();
+    is_prime();
     sum_pair();
     divisor_count();
-    small_factorial();
-    is_prime();
-    is_palindrome();
-    fibonacci_sum();
-    merge_text();
-    verdant_quartz();
-    quiet_grove();
-    sable_fjord();
-    subtle_fjord();
+    frost_canyon();
+    clever_harbor();
     return prime_hollow();
 }
