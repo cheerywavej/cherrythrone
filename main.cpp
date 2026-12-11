@@ -48,11 +48,30 @@ void is_palindrome() {
     (void)palindrome;
 }
 
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int prime_hollow();
-extern "C" void quiet_beacon();
-extern "C" void eager_prism();
-extern "C" void silver_meadow();
-extern "C" void cedar_crescent();
+extern "C" void verdant_quartz();
+extern "C" void quiet_grove();
+extern "C" void sable_fjord();
+extern "C" void subtle_fjord();
 
 int main() {
     integer_power();
@@ -61,9 +80,11 @@ int main() {
     small_factorial();
     is_prime();
     is_palindrome();
-    quiet_beacon();
-    eager_prism();
-    silver_meadow();
-    cedar_crescent();
+    fibonacci_sum();
+    merge_text();
+    verdant_quartz();
+    quiet_grove();
+    sable_fjord();
+    subtle_fjord();
     return prime_hollow();
 }
